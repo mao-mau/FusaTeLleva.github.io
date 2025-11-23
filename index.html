@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Define el tipo de documento y la versión de HTML. -->
+<html lang="es">
+<!-- Elemento raíz del documento, con el idioma español. -->
+
+<head>
+    <!-- Contiene metadatos y enlaces a recursos externos. -->
+    <meta charset="UTF-8">
+    <!-- Especifica la codificación de caracteres UTF-8 para compatibilidad con acentos y símbolos. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Asegura que la página se vea bien en todos los dispositivos (diseño responsivo). -->
+    <title>FusaTeLleva - Rutas de Transporte</title>
+    <!-- Título que aparece en la pestaña del navegador. -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Enlaza la hoja de estilos CSS externa. -->
+    <script src="script.js" defer></script>
+    <!-- Enlaza el archivo JavaScript y el atributo 'defer' asegura que se ejecute después de que el HTML se haya cargado. -->
+</head>
+
+<body>
+    <!-- Contiene todo el contenido visible de la página web. -->
+    <header>
+        <!-- Sección del encabezado de la página. -->
+        <div class="logo">
+            <div id="logo-container">
+                <!-- Aquí se puede añadir una imagen de logo -->
+            </div>
+            <h1>FusaTeLleva</h1>
+        </div>
+        <div class="search-container">
+            <!-- Contenedor para la barra de búsqueda. -->
+            <input type="search" id="search-bar" placeholder="Planea tu viaje...">
+            <span id="search-text" class="search-placeholder-text">Planea tu viaje</span>
+            <!-- Campo de entrada para que el usuario busque rutas. -->
+        </div>
+        <div id="recent-searches-container">
+            <!-- Contenedor para mostrar las búsquedas recientes. -->
+            <h3>Búsquedas Recientes</h3>
+            <!-- Título de la sección de búsquedas recientes. -->
+            <ul id="recent-searches-list"></ul>
+            <!-- Lista no ordenada que se llenará con las búsquedas recientes mediante JavaScript. -->
+        </div>
+    </header>
+
+        <main>
+            <!-- Contenido principal de la página. -->
+            <aside class="navigation-menu">
+                <!-- Menú de navegación lateral. -->
+                <h2>Categorías</h2>
+                <!-- Título del menú. -->
+                <ul>
+                    <!-- Lista de categorías de rutas. -->
+                    <li><a href="#" data-category="urbanas">Rutas Urbanas</a></li>
+                    <!-- Enlace para la categoría 'Rutas Urbanas'. El 'data-category' se usa en JS para identificarla. -->
+                    <li><a href="#" data-category="rurales">Rutas Rurales</a></li>
+                    <!-- Enlace para la categoría 'Rutas Rurales'. -->
+                    <li><a href="#" data-category="corregimientos">Corregimientos</a></li>
+                    <!-- Enlace para la categoría 'Corregimientos'. -->
+                    <li><a href="#" data-category="intermunicipales">Intermunicipales</a></li>
+                    <!-- Enlace para la categoría 'Intermunicipales'. -->
+                </ul>
+            </aside>      
+
+            <section id="content-cards" class="content-area">
+                <!-- Sección donde se mostrarán las tarjetas de contenido de las rutas. -->
+                <!-- Las tarjetas de ruta se generarán dinámicamente aquí con JavaScript. -->
+            </section>
+
+            <aside class="info-column">
+                <!-- Nueva columna de información general. -->
+                <h2>Información General</h2>
+                <div class="info-section">
+                    <h4>Sección 1</h4>
+                    <p>Contenido editable para la sección 1.</p>
+                </div>
+                <div class="info-section">
+                    <h4>Sección 2</h4>
+                    <p>Contenido editable para la sección 2.</p>
+                </div>
+                <div class="info-section">
+                    <h4>Sección 3</h4>
+                    <p>Contenido editable para la sección 3.</p>
+                </div>
+                <div class="info-section">
+                    <h4>Sección 4</h4>
+                    <p>Contenido editable para la sección 4.</p>
+                </div>
+            </aside>
+        </main>
+
+    <!-- Modal para mostrar detalles de la ruta (inicialmente oculto). -->
+    <div id="route-modal" class="modal">
+        <!-- Contenedor principal de la ventana modal. -->
+        <div class="modal-content">
+            <!-- Contenido de la ventana modal. -->
+            <span class="close-button">&times;</span>
+            <!-- Botón para cerrar la modal (una 'X'). -->
+            <h2 id="modal-route-name"></h2>
+            <!-- Título de la ruta, se llenará con JavaScript. -->
+            <div class="modal-details">
+                <!-- Contenedor para los detalles de la ruta. -->
+                <h3>Horario y Frecuencia</h3>
+                <!-- Título de la sección de horario. -->
+                <p id="modal-schedule"></p>
+                <!-- Párrafo para el horario, se llenará con JavaScript. -->
+                <h3>Recorrido</h3>
+                <!-- Título de la sección de recorrido. -->
+                <p id="modal-journey"></p>
+                <!-- Párrafo para el recorrido, se llenará con JavaScript. -->
+            </div>
+            <div class="modal-map-container">
+                <!-- Contenedor para el mapa. -->
+                <button id="show-map-button">Ver ruta en mapa</button>
+                <!-- Botón para mostrar el mapa. -->
+                <img id="modal-map-image" src="" alt="Mapa de la ruta" style="display: none;">
+                <!-- Imagen del mapa, inicialmente oculta. La fuente (src) se asignará con JavaScript. -->
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
